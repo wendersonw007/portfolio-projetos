@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html class="dark" lang="pt-BR">
 
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>QA.Automacao.Leilao - Testes Automatizados com Selenium</title>
-  <meta content="Projeto de testes automatizados desenvolvido em C# com Selenium WebDriver" name="description">
+  <title>QA.Automacao.Leilao - Testes Automatizados com Selenium | Wenderson Silva</title>
+  <meta content="Projeto de testes automatizados desenvolvido em C# com Selenium WebDriver por Wenderson Silva." name="description">
   <meta content="automação, testes, selenium, c#, qa, webdriver" name="keywords">
 
   <!-- Favicons -->
@@ -13,264 +13,240 @@
   <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
 
   <!-- Fonts -->
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
 
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Main CSS File -->
-  <link href="assets/css/main.css" rel="stylesheet">
+  <!-- Tailwind (CDN) + shared theme -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="assets/js/tailwind-theme.js"></script>
+  <link href="assets/css/theme-dark.css" rel="stylesheet">
 </head>
 
-<body class="portfolio-details-page">
+<body class="bg-background text-on-background">
 
-  <header id="header" class="header d-flex align-items-center sticky-top">
-    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
-
-      <a href="index.html" class="logo d-flex align-items-center">
-        <h1 class="sitename">Wenderson Silva</h1>
-      </a>
-
-      <nav id="navmenu" class="navmenu">
-        <ul>
-          <li><a href="index.html#hero">Home</a></li>
-          <li><a href="index.html#about">Sobre</a></li>
-          <li><a href="index.html#portfolio">Portfolio</a></li>
-          <li><a href="index.html#contatos">Contato</a></li>
-        </ul>
-        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
-      </nav>
-
-    </div>
-  </header>
-
-  <main class="main">
-
-    <!-- Page Title -->
-    <div class="page-title" data-aos="fade">
-      <div class="container d-lg-flex justify-content-between align-items-center">
-        <h1 class="mb-2 mb-lg-0">QA.Automacao.Leilao - Testes Automatizados</h1>
-        <nav class="breadcrumbs">
-          <ol>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="index.html#portfolio">Portfolio</a></li>
-            <li class="current">QA.Automacao.Leilao</li>
-          </ol>
-        </nav>
+  <!-- TopNavBar -->
+  <nav class="sticky top-0 w-full bg-surface/80 glass-nav border-b border-white/10 z-50">
+    <div class="flex justify-between items-center max-w-[1200px] mx-auto px-6 md:px-margin-desktop h-20">
+      <a href="index.html" class="font-headline-lg text-headline-lg font-extrabold text-on-surface">Wenderson Silva</a>
+      <div class="hidden md:flex items-center gap-8">
+        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-300" href="index.html#hero">Home</a>
+        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-300" href="index.html#about">Sobre</a>
+        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-300" href="index.html#curriculo">Currículo</a>
+        <a class="font-body-md text-body-md text-primary font-bold border-b-2 border-primary pb-1" href="index.html#projetos">Projetos</a>
+        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-300" href="index.html#contato">Contato</a>
       </div>
-    </div><!-- End Page Title -->
+      <a href="index.html#curriculo" class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-sm text-label-sm bloom-button">Currículo</a>
+    </div>
+  </nav>
 
-    <!-- Portfolio Details Section -->
-    <section id="portfolio-details" class="portfolio-details section">
+  <main class="max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop py-section-padding">
 
-      <div class="container" data-aos="fade-up">
+    <!-- Header -->
+    <header class="mb-16">
+      <div class="flex flex-wrap items-center gap-3 mb-6">
+        <span class="bg-secondary-container text-on-secondary-container px-4 py-1.5 rounded-full font-label-sm text-label-sm uppercase">Automação de Testes</span>
+        <span class="flex items-center gap-2 font-label-sm text-label-sm text-on-surface-variant">
+          <span class="material-symbols-outlined text-primary" style="font-size: 18px;">calendar_today</span> Projeto Educacional
+        </span>
+        <span class="flex items-center gap-2 font-label-sm text-label-sm text-on-surface-variant">
+          <span class="material-symbols-outlined text-primary" style="font-size: 18px;">code</span> C# / Selenium WebDriver
+        </span>
+      </div>
+      <h1 class="font-headline-xl text-headline-xl mb-6 leading-tight">QA.Automacao.Leilao — Testes Automatizados com Selenium</h1>
+      <p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl">
+        Projeto desenvolvido para demonstrar testes automatizados com Selenium WebDriver em C#, aplicando o padrão Page Object e a pirâmide de testes (Unit &gt; Service &gt; UI).
+      </p>
+      <div class="mt-8 flex items-center gap-4">
+        <a class="text-primary hover:underline flex items-center gap-2 font-body-md text-body-md" href="https://github.com/wendersonw007/Alura.LeilaoOnline" target="_blank" rel="noopener">
+          <span class="material-symbols-outlined" style="font-size: 20px;">link</span>
+          github.com/wendersonw007/Alura.LeilaoOnline
+        </a>
+      </div>
+    </header>
 
-        <div class="portfolio-details-slider swiper init-swiper">
-          <script type="application/json" class="swiper-config">
-            {
-              "loop": true,
-              "speed": 600,
-              "autoplay": false,
-              "slidesPerView": "auto",
-              "navigation": {
-                "nextEl": ".swiper-button-next",
-                "prevEl": ".swiper-button-prev"
-              },
-              "pagination": {
-                "el": ".swiper-pagination",
-                "type": "bullets",
-                "clickable": true
-              }
-            }
-          </script>
-          <div class="swiper-wrapper align-items-center">
+    <!-- Main Content Grid -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
 
-            <div class="swiper-slide">
-              <img src="csharpselenium/QAAutomacao.PNG" alt="Interface do projeto QA.Automacao.Leilao">
-            </div>
+      <!-- Left Column: Media & Tech -->
+      <div class="lg:col-span-7 space-y-12">
 
-            <!-- Video slide -->
-            <div class="swiper-slide">
-              <video width="100%" height="auto" controls>
-                <source src="csharpselenium/QAAutomacaoSelenium.mp4" type="video/mp4">
-                Seu navegador não suporta o elemento de vídeo.
-              </video>
-            </div>
-
+        <!-- Media -->
+        <div class="relative group">
+          <div class="aspect-video rounded-lg overflow-hidden border border-white/10 bg-surface-container shadow-2xl relative">
+            <video id="main-video" class="w-full h-full object-cover" controls poster="csharpselenium/QAAutomacao.PNG">
+              <source src="csharpselenium/QAAutomacaoSelenium.mp4" type="video/mp4">
+              Seu navegador não suporta a reprodução de vídeos.
+            </video>
           </div>
-          <div class="swiper-button-prev"></div>
-          <div class="swiper-button-next"></div>
-          <div class="swiper-pagination"></div>
+        </div>
+        <div class="grid grid-cols-3 gap-4">
+          <div class="aspect-video rounded-lg overflow-hidden border border-white/5">
+            <img class="w-full h-full object-cover" alt="Interface do projeto QA.Automacao.Leilao" src="csharpselenium/QAAutomacao.PNG">
+          </div>
         </div>
 
-        <div class="row justify-content-between gy-4 mt-4">
-
-          <div class="col-lg-8" data-aos="fade-up">
-            <div class="portfolio-description">
-              <h2>📘 Projeto de Testes Automatizados com Selenium em C# - QA.Automacao.Leilao</h2>
-              <p>
-                O <strong>QA.Automacao.Leilao</strong> é um projeto desenvolvido com o objetivo de demonstrar <strong>testes automatizados</strong> utilizando <strong>Selenium WebDriver com C#</strong>. A arquitetura adotada segue boas práticas como o <strong>padrão Page Object</strong> e a organização dos testes considerando o conceito de pirâmide de testes (Unit > Service > UI).
-              </p>
-
-              <h3>🧰 Tecnologias e Ferramentas Utilizadas</h3>
-              <ul>
-                <li><strong>C# (.NET)</strong> - Linguagem principal do projeto</li>
-                <li><strong>Selenium WebDriver</strong> - Framework para automação de navegadores</li>
-                <li><strong>ChromeDriver</strong> - Driver para execução no Google Chrome</li>
-                <li><strong>xUnit</strong> - Framework para execução dos testes</li>
-                <li><strong>WebDriverManager</strong> - Gerenciamento automático de drivers</li>
-              </ul>
-
-              <h3>🧱 Estrutura do Projeto</h3>
-              <div class="code-block">
-                <pre>/Tests
+        <!-- Estrutura do Projeto -->
+        <section>
+          <h3 class="font-headline-lg text-headline-lg mb-6">Estrutura do Projeto</h3>
+          <div class="bg-surface-container-high rounded-lg p-6 border border-white/5 font-body-md text-body-md text-on-surface-variant">
+            <pre class="whitespace-pre-wrap">/Tests
   ├── Fixtures
   ├── Pages
   ├── Tests
   └── Drivers</pre>
+          </div>
+          <ul class="list-disc list-inside text-on-surface-variant space-y-2 font-body-md mt-4">
+            <li><span class="font-bold text-primary">Page Objects:</span> implementação do padrão Page Object para reutilização de código.</li>
+            <li><span class="font-bold text-primary">Fixtures:</span> contexto compartilhado entre testes (ClassFixture e CollectionFixture).</li>
+            <li><span class="font-bold text-primary">Tests:</span> casos de teste organizados por funcionalidade.</li>
+          </ul>
+        </section>
+
+        <!-- Technologies Used -->
+        <section>
+          <h3 class="font-headline-lg text-headline-lg mb-6">Stack Tecnológica</h3>
+          <div class="flex flex-wrap gap-3">
+            <div class="bg-surface-container-high px-5 py-2.5 rounded-full flex items-center gap-3 border border-white/5">
+              <span class="w-2 h-2 rounded-full bg-[#178600]"></span>
+              <span class="font-body-md text-body-md">C# (.NET)</span>
+            </div>
+            <div class="bg-surface-container-high px-5 py-2.5 rounded-full flex items-center gap-3 border border-white/5">
+              <span class="w-2 h-2 rounded-full bg-[#43B02A]"></span>
+              <span class="font-body-md text-body-md">Selenium WebDriver</span>
+            </div>
+            <div class="bg-surface-container-high px-5 py-2.5 rounded-full flex items-center gap-3 border border-white/5">
+              <span class="w-2 h-2 rounded-full bg-[#4285F4]"></span>
+              <span class="font-body-md text-body-md">ChromeDriver</span>
+            </div>
+            <div class="bg-surface-container-high px-5 py-2.5 rounded-full flex items-center gap-3 border border-white/5">
+              <span class="w-2 h-2 rounded-full bg-[#88ceff]"></span>
+              <span class="font-body-md text-body-md">xUnit</span>
+            </div>
+            <div class="bg-surface-container-high px-5 py-2.5 rounded-full flex items-center gap-3 border border-white/5">
+              <span class="w-2 h-2 rounded-full bg-[#ffb955]"></span>
+              <span class="font-body-md text-body-md">WebDriverManager</span>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Right Column: Case Study Details -->
+      <div class="lg:col-span-5 space-y-6">
+
+        <div class="space-y-4">
+          <div class="bg-surface-container-low rounded-lg border border-white/5 accordion-item accordion-active">
+            <button class="w-full flex justify-between items-center p-6 text-left" onclick="toggleAccordion(this)">
+              <div class="flex items-center gap-4">
+                <span class="material-symbols-outlined text-primary">analytics</span>
+                <span class="font-headline-lg text-[20px] font-bold">Visão Geral</span>
               </div>
-              <ul>
-                <li><strong>Page Objects:</strong> Implementação do padrão Page Object para reutilização de código</li>
-                <li><strong>Fixtures:</strong> Contexto compartilhado entre testes (uso de ClassFixture e CollectionFixture)</li>
-                <li><strong>Tests:</strong> Casos de testes organizados por funcionalidade</li>
-              </ul>
-
-              <h3>🔄 Ciclo de Vida dos Testes</h3>
-              <ul>
-                <li>Setup / TearDown com construtores e Dispose()</li>
-                <li>Compartilhamento de contexto com ClassFixture e CollectionFixture</li>
-                <li>Gestão automática do ciclo de vida do WebDriver</li>
-              </ul>
-
-              <h3>🔎 Comandos e Métodos Importantes</h3>
-              <div class="code-block">
-                <pre>driver.Navigate().GoToUrl("...");
-driver.Title;
-driver.PageSource;
-
-element.FindElement(By.Id("..."));
-element.SendKeys("...");
-element.Click();
-element.Submit();
-element.Displayed;
-element.Text;</pre>
+              <span class="material-symbols-outlined chevron-icon transition-transform duration-300">expand_more</span>
+            </button>
+            <div class="accordion-content">
+              <div class="px-6 pb-6 pt-2 font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Suíte de testes automatizados end-to-end para um site de leilão online, construída com Selenium WebDriver em C#, seguindo o padrão Page Object e organizando os testes segundo o conceito de pirâmide de testes (Unit &gt; Service &gt; UI).
               </div>
-
-              <h3>🧼 Boas Práticas Implementadas</h3>
-              <ul>
-                <li><strong>Page Object Pattern:</strong> Evita repetição de código e melhora a manutenibilidade</li>
-                <li><strong>Separação de responsabilidades:</strong> Clara distinção entre lógica de teste e lógica de navegação</li>
-                <li><strong>Reutilização de contexto:</strong> Uso eficiente de Fixtures para otimizar a execução</li>
-                <li><strong>Testes independentes:</strong> Cada teste pode ser executado isoladamente</li>
-              </ul>
-
-              <h3>🚀 Benefícios e Aprendizados</h3>
-              <ul>
-                <li>Demonstração de proficiência em automação de testes com C#</li>
-                <li>Aplicação de padrões de projeto reconhecidos na indústria</li>
-                <li>Experiência prática com Selenium WebDriver</li>
-                <li>Conhecimento em frameworks de teste (xUnit)</li>
-                <li>Compreensão do ciclo de vida de testes automatizados</li>
-              </ul>
-
-              <div class="testimonial-item">
-                <p>
-                  <i class="bi bi-quote quote-icon-left"></i>
-                  <span>Este projeto representa minha dedicação ao aprendizado contínuo em QA Automation, demonstrando habilidades tanto em desenvolvimento quanto em garantia de qualidade, essenciais para entregar software confiável e de alta qualidade.</span>
-                  <i class="bi bi-quote quote-icon-right"></i>
-                </p>
-                <div>
-                  <h3>Wenderson Silva</h3>
-                  <h4>Analista de Testes Pleno & QA Automation</h4>
-                </div>
-              </div>
-
-              <h3>📈 Resultados e Competências</h3>
-              <p>
-                O projeto demonstra competência técnica em automação de testes, evidenciando conhecimento em ferramentas modernas de QA, padrões de desenvolvimento e boas práticas de teste. Representa a capacidade de criar soluções de teste robustas e maintíveis, contribuindo para a qualidade e confiabilidade do software.
-              </p>
-
-              <h3>🎬 Demonstração em Vídeo</h3>
-              <p>Veja abaixo uma demonstração prática dos testes automatizados com Selenium em C#:</p>
-
-              <div class="video-container" style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; margin: 20px 0;">
-                <video controls style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
-                  <source src="assets/video/qa-automacao-demo.mp4" type="video/mp4">
-                  Seu navegador não suporta a reprodução de vídeos.
-                  <a href="assets/video/qa-automacao-demo.mp4" download>Clique aqui para baixar o vídeo</a>.
-                </video>
-              </div>
-
             </div>
           </div>
 
-          <div class="col-lg-3" data-aos="fade-up" data-aos-delay="100">
-            <div class="portfolio-info">
-              <h3>Informações do Projeto</h3>
-              <ul>
-                <li><strong>Categoria</strong> Automação de Testes</li>
-                <li><strong>Tecnologia</strong> C# / Selenium</li>
-                <li><strong>Status</strong> Concluído</li>
-                <li><strong>Tipo</strong> Projeto Educacional</li>
-                <li><strong>Arquitetura</strong> Page Object</li>
-                <li><strong>Framework</strong> xUnit</li>
-                <li><a href="https://github.com/wendersonw007/Alura.LeilaoOnline" class="btn-visit align-self-start" target="_blank">🔗 Ver no GitHub</a></li>
-                <li><a href="#" onclick="document.querySelector('.video-container video').scrollIntoView({behavior: 'smooth', block: 'center'}); document.querySelector('.video-container video').play(); return false;" class="btn-visit align-self-start">🎥 Ver Demonstração</a></li>
-              </ul>
+          <div class="bg-surface-container-low rounded-lg border border-white/5 accordion-item">
+            <button class="w-full flex justify-between items-center p-6 text-left" onclick="toggleAccordion(this)">
+              <div class="flex items-center gap-4">
+                <span class="material-symbols-outlined text-primary">priority_high</span>
+                <span class="font-headline-lg text-[20px] font-bold">O Desafio</span>
+              </div>
+              <span class="material-symbols-outlined chevron-icon transition-transform duration-300">expand_more</span>
+            </button>
+            <div class="accordion-content">
+              <div class="px-6 pb-6 pt-2 font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Estruturar uma suíte de testes de UI que fosse fácil de manter e reutilizar, evitando código duplicado entre cenários, com gestão correta do ciclo de vida do WebDriver (setup/teardown) e testes independentes entre si.
+              </div>
             </div>
           </div>
 
+          <div class="bg-surface-container-low rounded-lg border border-white/5 accordion-item">
+            <button class="w-full flex justify-between items-center p-6 text-left" onclick="toggleAccordion(this)">
+              <div class="flex items-center gap-4">
+                <span class="material-symbols-outlined text-primary">architecture</span>
+                <span class="font-headline-lg text-[20px] font-bold">A Solução</span>
+              </div>
+              <span class="material-symbols-outlined chevron-icon transition-transform duration-300">expand_more</span>
+            </button>
+            <div class="accordion-content">
+              <div class="px-6 pb-6 pt-2 font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Apliquei o padrão Page Object para separar a lógica de navegação da lógica de teste, com Fixtures (ClassFixture/CollectionFixture) para compartilhar contexto entre testes e gestão automática do ciclo de vida do WebDriver via construtores e Dispose().
+              </div>
+            </div>
+          </div>
         </div>
 
-      </div>
+        <!-- Key Results -->
+        <div class="bg-surface-container rounded-lg p-8 border border-white/10 mt-8">
+          <h4 class="font-headline-lg text-[24px] mb-6 flex items-center gap-3">
+            <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+            Impacto &amp; Resultados
+          </h4>
+          <ul class="space-y-4">
+            <li class="flex items-start gap-4">
+              <span class="material-symbols-outlined text-primary mt-1" style="font-size: 20px;">check_circle</span>
+              <span class="font-body-md text-body-md">Demonstração de proficiência em automação de testes com C# e Selenium WebDriver.</span>
+            </li>
+            <li class="flex items-start gap-4">
+              <span class="material-symbols-outlined text-primary mt-1" style="font-size: 20px;">check_circle</span>
+              <span class="font-body-md text-body-md">Aplicação de padrões de projeto reconhecidos na indústria (Page Object).</span>
+            </li>
+            <li class="flex items-start gap-4">
+              <span class="material-symbols-outlined text-primary mt-1" style="font-size: 20px;">check_circle</span>
+              <span class="font-body-md text-body-md">Testes independentes entre si, com gestão eficiente do ciclo de vida do WebDriver.</span>
+            </li>
+            <li class="flex items-start gap-4">
+              <span class="material-symbols-outlined text-primary mt-1" style="font-size: 20px;">check_circle</span>
+              <span class="font-body-md text-body-md">Base de código reutilizável e de fácil manutenção para novos cenários de teste.</span>
+            </li>
+          </ul>
+        </div>
 
-    </section><!-- /Portfolio Details Section -->
+        <!-- CTAs -->
+        <div class="flex flex-col sm:flex-row gap-4 mt-12">
+          <button onclick="document.getElementById('main-video').scrollIntoView({behavior:'smooth', block:'center'}); document.getElementById('main-video').play();" class="flex-1 bg-primary text-on-primary py-4 rounded-full font-label-sm text-label-sm bloom-button flex items-center justify-center gap-2">
+            <span class="material-symbols-outlined">play_circle</span>
+            Ver Demonstração
+          </button>
+          <a href="https://github.com/wendersonw007/Alura.LeilaoOnline" target="_blank" rel="noopener" class="flex-1 bg-surface-container-high text-on-surface py-4 rounded-full font-label-sm text-label-sm border border-white/10 hover:bg-surface-variant transition-colors flex items-center justify-center gap-2">
+            <span class="material-symbols-outlined">code</span>
+            Ver no GitHub
+          </a>
+        </div>
 
-  </main>
-
-  <footer id="footer" class="footer accent-background">
-
-    <div class="container">
-      <div class="copyright text-center ">
-        <p>© <span>Copyright</span> <strong class="px-1 sitename"><a href="https://linkedin.com/in/wendersonsilva" target="_blank" style="color: inherit; text-decoration: none;">Wenderson Silva</a></strong> <span>Todos os Direitos Reservados</span></p>
-      </div>
-      <div class="social-links d-flex justify-content-center">
-        <a href=""><i class="bi bi-twitter-x"></i></a>
-        <a href=""><i class="bi bi-facebook"></i></a>
-        <a href=""><i class="bi bi-instagram"></i></a>
-        <a href="https://www.linkedin.com/in/wenderson-silva007/"><i class="bi bi-linkedin"></i></a>
+        <!-- Next Project link -->
+        <div class="pt-8 border-t border-white/5 flex justify-end">
+          <a class="group flex items-center gap-3 text-on-surface-variant hover:text-primary transition-colors" href="jmeter-details.html">
+            <span class="font-label-sm text-label-sm">Próximo Projeto</span>
+            <div class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center group-hover:border-primary transition-all">
+              <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+            </div>
+          </a>
+        </div>
       </div>
     </div>
+  </main>
 
+  <!-- Footer -->
+  <footer class="bg-surface-container-lowest w-full py-section-padding border-t border-white/5">
+    <div class="flex flex-col md:flex-row justify-between items-center max-w-[1200px] mx-auto px-margin-desktop">
+      <div class="flex flex-col items-center md:items-start gap-4">
+        <div class="font-headline-lg text-headline-lg font-bold text-primary">Wenderson Silva</div>
+        <p class="font-label-sm text-label-sm text-on-surface-variant">© 2026 Wenderson Silva. Todos os direitos reservados.</p>
+      </div>
+      <div class="flex gap-8 mt-8 md:mt-0">
+        <a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-all opacity-80 hover:opacity-100" href="https://www.linkedin.com/in/wenderson-silva007/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-all opacity-80 hover:opacity-100" href="https://github.com/wendersonw007" target="_blank" rel="noopener">GitHub</a>
+        <a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-all opacity-80 hover:opacity-100" href="mailto:wenderson17@gmail.com">Email</a>
+      </div>
+    </div>
   </footer>
 
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-  <!-- Preloader -->
-  <div id="preloader"></div>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-
-  <!-- Main JS File -->
-  <script src="assets/js/main.js"></script>
-
+  <script src="assets/js/theme-dark.js"></script>
 </body>
 
 </html>

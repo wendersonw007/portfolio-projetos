@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html class="dark" lang="pt-BR">
 
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Testes de Performance com JMeter</title>
-  <meta content="Projeto de testes de performance utilizando Apache JMeter com foco em automação de testes" name="description">
+  <title>Testes de Performance com JMeter | Wenderson Silva</title>
+  <meta content="Projeto de testes de performance utilizando Apache JMeter com foco em automação de testes, por Wenderson Silva." name="description">
   <meta content="jmeter, performance, testes, automação, qa, qualidade software" name="keywords">
 
   <!-- Favicons -->
@@ -13,265 +13,236 @@
   <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
 
   <!-- Fonts -->
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
 
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Main CSS File -->
-  <link href="assets/css/main.css" rel="stylesheet">
+  <!-- Tailwind (CDN) + shared theme -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="assets/js/tailwind-theme.js"></script>
+  <link href="assets/css/theme-dark.css" rel="stylesheet">
 </head>
 
-<body class="portfolio-details-page">
+<body class="bg-background text-on-background">
 
-  <header id="header" class="header d-flex align-items-center sticky-top">
-    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
-
-      <a href="index.html" class="logo d-flex align-items-center">
-        <h1 class="sitename">Wenderson Silva</h1>
-      </a>
-
-      <nav id="navmenu" class="navmenu">
-        <ul>
-          <li><a href="index.html#hero">Home</a></li>
-          <li><a href="index.html#about">Sobre</a></li>
-          <li><a href="index.html#portfolio">Portfolio</a></li>
-          <li><a href="index.html#contatos">Contato</a></li>
-        </ul>
-        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
-      </nav>
-
+  <!-- TopNavBar -->
+  <nav class="sticky top-0 w-full bg-surface/80 glass-nav border-b border-white/10 z-50">
+    <div class="flex justify-between items-center max-w-[1200px] mx-auto px-6 md:px-margin-desktop h-20">
+      <a href="index.html" class="font-headline-lg text-headline-lg font-extrabold text-on-surface">Wenderson Silva</a>
+      <div class="hidden md:flex items-center gap-8">
+        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-300" href="index.html#hero">Home</a>
+        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-300" href="index.html#about">Sobre</a>
+        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-300" href="index.html#curriculo">Currículo</a>
+        <a class="font-body-md text-body-md text-primary font-bold border-b-2 border-primary pb-1" href="index.html#projetos">Projetos</a>
+        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-300" href="index.html#contato">Contato</a>
+      </div>
+      <a href="index.html#curriculo" class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-sm text-label-sm bloom-button">Currículo</a>
     </div>
-  </header>
+  </nav>
 
-  <main class="main">
+  <main class="max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop py-section-padding">
 
-    <!-- Page Title -->
-    <div class="page-title" data-aos="fade">
-      <div class="container d-lg-flex justify-content-between align-items-center">
-        <h1 class="mb-2 mb-lg-0">Testes de Performance com JMeter</h1>
-        <nav class="breadcrumbs">
-          <ol>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="index.html#portfolio">Portfolio</a></li>
-            <li class="current">JMeter Performance</li>
-          </ol>
-        </nav>
+    <!-- Header -->
+    <header class="mb-16">
+      <div class="flex flex-wrap items-center gap-3 mb-6">
+        <span class="bg-secondary-container text-on-secondary-container px-4 py-1.5 rounded-full font-label-sm text-label-sm uppercase">Testes de Performance</span>
+        <span class="flex items-center gap-2 font-label-sm text-label-sm text-on-surface-variant">
+          <span class="material-symbols-outlined text-primary" style="font-size: 18px;">calendar_today</span> Curso de Qualidade de Software
+        </span>
+        <span class="flex items-center gap-2 font-label-sm text-label-sm text-on-surface-variant">
+          <span class="material-symbols-outlined text-primary" style="font-size: 18px;">speed</span> Apache JMeter
+        </span>
       </div>
-    </div><!-- End Page Title -->
+      <h1 class="font-headline-xl text-headline-xl mb-6 leading-tight">Testes de Performance com Apache JMeter</h1>
+      <p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl">
+        Projeto desenvolvido no curso de Qualidade de Software, com foco em testes de performance utilizando o Apache JMeter: configuração de massa de dados, monitoria em tempo real e análise de resultados.
+      </p>
+      <div class="mt-8 flex items-center gap-4">
+        <a class="text-primary hover:underline flex items-center gap-2 font-body-md text-body-md" href="https://github.com/wendersonw007/jmeter-performance" target="_blank" rel="noopener">
+          <span class="material-symbols-outlined" style="font-size: 20px;">link</span>
+          github.com/wendersonw007/jmeter-performance
+        </a>
+      </div>
+    </header>
 
-    <!-- Portfolio Details Section -->
-    <section id="portfolio-details" class="portfolio-details section">
+    <!-- Main Content Grid -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
 
-      <div class="container" data-aos="fade-up">
+      <!-- Left Column: Media & Tech -->
+      <div class="lg:col-span-7 space-y-12">
 
-        <div class="portfolio-details-slider swiper init-swiper">
-          <script type="application/json" class="swiper-config">
-            {
-              "loop": true,
-              "speed": 600,
-              "autoplay": false,
-              "slidesPerView": "auto",
-              "navigation": {
-                "nextEl": ".swiper-button-next",
-                "prevEl": ".swiper-button-prev"
-              },
-              "pagination": {
-                "el": ".swiper-pagination",
-                "type": "bullets",
-                "clickable": true
-              }
-            }
-          </script>
-          <div class="swiper-wrapper align-items-center">
-
-            <div class="swiper-slide">
-              <img src="assets/img/portfolio/jmeter-1.png" alt="Interface JMeter - Configuração Principal">
-            </div>
-
-            <div class="swiper-slide">
-              <img src="assets/img/portfolio/jmeter-2.png" alt="CSV Data Set Config - Massa de Dados">
-            </div>
-
-            <div class="swiper-slide">
-              <img src="assets/img/portfolio/jmeter-3.png" alt="HTTP Cookie Manager - Gerenciamento de Sessão">
-            </div>
-
-            <div class="swiper-slide">
-              <img src="assets/img/portfolio/jmeter-4.png" alt="Plugins e Monitoria de Performance">
-            </div>
-
-            <div class="swiper-slide">
-              <img src="assets/img/portfolio/jmeter-5.png" alt="Resultados e Análise de Testes">
-            </div>
-
-            <div class="swiper-slide">
-              <img src="assets/img/portfolio/jmeter-6.png" alt="Configuração de Thread Groups">
-            </div>
-
-            <div class="swiper-slide">
-              <img src="assets/img/portfolio/jmeter-7.png" alt="Configuração de HTTP Requests">
-            </div>
-
-            <div class="swiper-slide">
-              <img src="assets/img/portfolio/jmeter-8.png" alt="Listeners e Relatórios de Performance">
-            </div>
-
-            <div class="swiper-slide">
-              <img src="assets/img/portfolio/jmeter-9.png" alt="Análise Detalhada de Métricas">
-            </div>
-
-            <div class="swiper-slide">
-              <img src="assets/img/portfolio/jmeter-10.png" alt="Gráficos de Performance e Resultados">
-            </div>
-
+        <!-- Media -->
+        <div class="relative group">
+          <div class="aspect-video rounded-lg overflow-hidden border border-white/10 bg-surface-container shadow-2xl relative">
+            <video id="main-video" class="w-full h-full object-cover" controls poster="assets/img/portfolio/jmeter-main.png">
+              <source src="assets/video/jmeter-demo.mp4" type="video/mp4">
+              Seu navegador não suporta a reprodução de vídeos.
+            </video>
           </div>
-          <div class="swiper-button-prev"></div>
-          <div class="swiper-button-next"></div>
-          <div class="swiper-pagination"></div>
+        </div>
+        <div class="grid grid-cols-3 gap-4">
+          <div class="aspect-video rounded-lg overflow-hidden border border-white/5">
+            <img class="w-full h-full object-cover" alt="CSV Data Set Config - Massa de Dados" src="assets/img/portfolio/jmeter-2.png">
+          </div>
+          <div class="aspect-video rounded-lg overflow-hidden border border-white/5">
+            <img class="w-full h-full object-cover" alt="Plugins e Monitoria de Performance" src="assets/img/portfolio/jmeter-4.png">
+          </div>
+          <div class="aspect-video rounded-lg overflow-hidden border border-white/5">
+            <img class="w-full h-full object-cover" alt="Gráficos de Performance e Resultados" src="assets/img/portfolio/jmeter-10.png">
+          </div>
         </div>
 
-        <div class="row justify-content-between gy-4 mt-4">
+        <!-- Estrutura do Projeto -->
+        <section>
+          <h3 class="font-headline-lg text-headline-lg mb-6">Estrutura do Projeto</h3>
+          <ul class="list-disc list-inside text-on-surface-variant space-y-2 font-body-md">
+            <li><span class="font-bold text-primary">performance/:</span> arquivos JMX principais de testes de performance.</li>
+            <li><span class="font-bold text-primary">gravacao/:</span> scripts de gravação e configurações de HTTP Cookie Manager.</li>
+            <li><span class="font-bold text-primary">imagens/:</span> screenshots das configurações e resultados.</li>
+            <li><span class="font-bold text-primary">video/:</span> demonstração em vídeo da execução dos testes.</li>
+          </ul>
+        </section>
 
-          <div class="col-lg-8" data-aos="fade-up">
-            <div class="portfolio-description">
-              <h2>🎯 Projeto de Testes de Performance com JMeter</h2>
-              <p>
-                Este projeto foi desenvolvido como parte do curso <strong>Qualidade de Software</strong>, com foco em <strong>testes de performance</strong> utilizando o Apache JMeter. O objetivo é demonstrar a aplicação prática de conceitos de testes de performance, incluindo configuração e execução de testes abrangentes.
-              </p>
-
-              <h3>⚙️ Tópicos Abordados</h3>
-              <ul>
-                <li><strong>Configuração de Massa de Dados:</strong> Utilização de CSV Data Set Config para parametrização de testes com dados variáveis</li>
-                <li><strong>Plugins e Monitoria:</strong> Implementação de plugins para coleta de métricas e monitoria em tempo real durante a execução dos testes</li>
-                <li><strong>Gravação de Fluxo:</strong> Utilização do HTTP(S) Test Script Recorder para captura e reprodução de fluxos de usuário</li>
-                <li><strong>Análise de Resultados:</strong> Interpretação de relatórios e métricas de performance gerados pelo JMeter</li>
-              </ul>
-
-              <h3>🚀 Funcionalidades Implementadas</h3>
-              <ul>
-                <li>Configuração de planos de teste estruturados</li>
-                <li>Gerenciamento de cookies HTTP para manutenção de sessão</li>
-                <li>Parametrização de dados através de arquivos CSV</li>
-                <li>Implementação de listeners customizados para análise</li>
-                <li>Configuração de thread groups para simulação de carga</li>
-                <li>Validação de respostas e assertivas de performance</li>
-              </ul>
-
-              <div class="testimonial-item">
-                <p>
-                  <i class="bi bi-quote quote-icon-left"></i>
-                  <span>Este projeto reflete o conhecimento adquirido durante o curso, com foco na aplicação prática do JMeter para testes de performance, incluindo preparação de ambiente, configuração de massa de dados e análise de resultados.</span>
-                  <i class="bi bi-quote quote-icon-right"></i>
-                </p>
-                <div>
-                  <h3>Wenderson Silva</h3>
-                  <h4>QA Automation & Performance Testing</h4>
-                </div>
-              </div>
-
-              <h3>📊 Estrutura do Projeto</h3>
-              <ul>
-                <li><strong>performance/:</strong> Arquivos JMX principais de testes de performance</li>
-                <li><strong>gravacao/:</strong> Scripts de gravação e configurações de HTTP Cookie Manager</li>
-                <li><strong>imagens/:</strong> Screenshots das configurações e resultados</li>
-                <li><strong>video/:</strong> Demonstração em vídeo da execução dos testes</li>
-              </ul>
-
-              <h3>🔧 Tecnologias e Ferramentas</h3>
-              <ul>
-                <li>Apache JMeter para execução dos testes</li>
-                <li>Plugins JMeter customizados conforme necessidade</li>
-                <li>CSV para massa de dados variável</li>
-                <li>HTTP(S) Test Script Recorder para captura de fluxos</li>
-              </ul>
-
-              <h3>📈 Resultados e Aprendizado</h3>
-              <p>
-                O projeto demonstra competência em testes de performance, incluindo planejamento de cenários de teste, configuração de ambiente, execução de testes com diferentes cargas e análise detalhada de resultados para identificação de gargalos e otimizações.
-              </p>
-
-              <h3>🎬 Demonstração em Vídeo</h3>
-              <p>Veja abaixo uma demonstração prática da execução dos testes de performance com JMeter:</p>
-
-              <div class="video-container" style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; margin: 20px 0;">
-                <video controls style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
-                  <source src="assets/video/jmeter-demo.mp4" type="video/mp4">
-                  Seu navegador não suporta a reprodução de vídeos.
-                  <a href="assets/video/jmeter-demo.mp4" download>Clique aqui para baixar o vídeo</a>.
-                </video>
-              </div>
-
+        <!-- Technologies Used -->
+        <section>
+          <h3 class="font-headline-lg text-headline-lg mb-6">Stack Tecnológica</h3>
+          <div class="flex flex-wrap gap-3">
+            <div class="bg-surface-container-high px-5 py-2.5 rounded-full flex items-center gap-3 border border-white/5">
+              <span class="w-2 h-2 rounded-full bg-[#D22128]"></span>
+              <span class="font-body-md text-body-md">Apache JMeter</span>
+            </div>
+            <div class="bg-surface-container-high px-5 py-2.5 rounded-full flex items-center gap-3 border border-white/5">
+              <span class="w-2 h-2 rounded-full bg-[#88ceff]"></span>
+              <span class="font-body-md text-body-md">CSV Data Set Config</span>
+            </div>
+            <div class="bg-surface-container-high px-5 py-2.5 rounded-full flex items-center gap-3 border border-white/5">
+              <span class="w-2 h-2 rounded-full bg-[#ffb955]"></span>
+              <span class="font-body-md text-body-md">HTTP(S) Test Script Recorder</span>
+            </div>
+            <div class="bg-surface-container-high px-5 py-2.5 rounded-full flex items-center gap-3 border border-white/5">
+              <span class="w-2 h-2 rounded-full bg-[#dd9728]"></span>
+              <span class="font-body-md text-body-md">Listeners &amp; Plugins</span>
             </div>
           </div>
-
-          <div class="col-lg-3" data-aos="fade-up" data-aos-delay="100">
-            <div class="portfolio-info">
-              <h3>Informações do Projeto</h3>
-              <ul>
-                <li><strong>Categoria</strong> Automação QA</li>
-                <li><strong>Tecnologia</strong> Apache JMeter</li>
-                <li><strong>Status</strong> Concluído</li>
-                <li><strong>Tipo</strong> Performance Testing</li>
-                <li><strong>Foco</strong> Qualidade de Software</li>
-                <li><strong>Aplicação</strong> Curso Prático</li>
-                <li><a href="https://github.com/wendersonw007/jmeter-performance" class="btn-visit align-self-start" target="_blank">📂 Ver no GitHub</a></li>
-                <li><a href="#" onclick="document.querySelector('.video-container video').scrollIntoView({behavior: 'smooth', block: 'center'}); document.querySelector('.video-container video').play(); return false;" class="btn-visit align-self-start">🎥 Ver Demonstração</a></li>
-              </ul>
-            </div>
-          </div>
-
-        </div>
-
+        </section>
       </div>
 
-    </section><!-- /Portfolio Details Section -->
+      <!-- Right Column: Case Study Details -->
+      <div class="lg:col-span-5 space-y-6">
 
+        <div class="space-y-4">
+          <div class="bg-surface-container-low rounded-lg border border-white/5 accordion-item accordion-active">
+            <button class="w-full flex justify-between items-center p-6 text-left" onclick="toggleAccordion(this)">
+              <div class="flex items-center gap-4">
+                <span class="material-symbols-outlined text-primary">analytics</span>
+                <span class="font-headline-lg text-[20px] font-bold">Visão Geral</span>
+              </div>
+              <span class="material-symbols-outlined chevron-icon transition-transform duration-300">expand_more</span>
+            </button>
+            <div class="accordion-content">
+              <div class="px-6 pb-6 pt-2 font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Projeto prático de testes de performance com Apache JMeter, cobrindo planejamento de cenários, configuração de ambiente, parametrização de dados e análise de métricas de carga.
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-surface-container-low rounded-lg border border-white/5 accordion-item">
+            <button class="w-full flex justify-between items-center p-6 text-left" onclick="toggleAccordion(this)">
+              <div class="flex items-center gap-4">
+                <span class="material-symbols-outlined text-primary">priority_high</span>
+                <span class="font-headline-lg text-[20px] font-bold">O Desafio</span>
+              </div>
+              <span class="material-symbols-outlined chevron-icon transition-transform duration-300">expand_more</span>
+            </button>
+            <div class="accordion-content">
+              <div class="px-6 pb-6 pt-2 font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Simular cenários de carga realistas com dados variáveis, manter sessão HTTP entre requisições e extrair, dos relatórios do JMeter, informações acionáveis sobre gargalos de performance.
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-surface-container-low rounded-lg border border-white/5 accordion-item">
+            <button class="w-full flex justify-between items-center p-6 text-left" onclick="toggleAccordion(this)">
+              <div class="flex items-center gap-4">
+                <span class="material-symbols-outlined text-primary">architecture</span>
+                <span class="font-headline-lg text-[20px] font-bold">A Solução</span>
+              </div>
+              <span class="material-symbols-outlined chevron-icon transition-transform duration-300">expand_more</span>
+            </button>
+            <div class="accordion-content">
+              <div class="px-6 pb-6 pt-2 font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Utilizei o HTTP(S) Test Script Recorder para capturar fluxos reais de usuário, CSV Data Set Config para parametrização de massa de dados, HTTP Cookie Manager para gestão de sessão e Thread Groups com listeners customizados para simular carga e coletar métricas em tempo real.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Key Results -->
+        <div class="bg-surface-container rounded-lg p-8 border border-white/10 mt-8">
+          <h4 class="font-headline-lg text-[24px] mb-6 flex items-center gap-3">
+            <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+            Impacto &amp; Resultados
+          </h4>
+          <ul class="space-y-4">
+            <li class="flex items-start gap-4">
+              <span class="material-symbols-outlined text-primary mt-1" style="font-size: 20px;">check_circle</span>
+              <span class="font-body-md text-body-md">Planos de teste estruturados com simulação de carga via thread groups.</span>
+            </li>
+            <li class="flex items-start gap-4">
+              <span class="material-symbols-outlined text-primary mt-1" style="font-size: 20px;">check_circle</span>
+              <span class="font-body-md text-body-md">Parametrização de dados via CSV para cenários com múltiplos usuários.</span>
+            </li>
+            <li class="flex items-start gap-4">
+              <span class="material-symbols-outlined text-primary mt-1" style="font-size: 20px;">check_circle</span>
+              <span class="font-body-md text-body-md">Identificação de gargalos de performance através de análise de listeners e relatórios.</span>
+            </li>
+            <li class="flex items-start gap-4">
+              <span class="material-symbols-outlined text-primary mt-1" style="font-size: 20px;">check_circle</span>
+              <span class="font-body-md text-body-md">Validação de respostas e assertivas de performance ponta a ponta.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- CTAs -->
+        <div class="flex flex-col sm:flex-row gap-4 mt-12">
+          <button onclick="document.getElementById('main-video').scrollIntoView({behavior:'smooth', block:'center'}); document.getElementById('main-video').play();" class="flex-1 bg-primary text-on-primary py-4 rounded-full font-label-sm text-label-sm bloom-button flex items-center justify-center gap-2">
+            <span class="material-symbols-outlined">play_circle</span>
+            Ver Demonstração
+          </button>
+          <a href="https://github.com/wendersonw007/jmeter-performance" target="_blank" rel="noopener" class="flex-1 bg-surface-container-high text-on-surface py-4 rounded-full font-label-sm text-label-sm border border-white/10 hover:bg-surface-variant transition-colors flex items-center justify-center gap-2">
+            <span class="material-symbols-outlined">code</span>
+            Ver no GitHub
+          </a>
+        </div>
+
+        <!-- Next Project link -->
+        <div class="pt-8 border-t border-white/5 flex justify-end">
+          <a class="group flex items-center gap-3 text-on-surface-variant hover:text-primary transition-colors" href="automacao-details.html">
+            <span class="font-label-sm text-label-sm">Próximo Projeto</span>
+            <div class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center group-hover:border-primary transition-all">
+              <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
   </main>
 
-  <footer id="footer" class="footer accent-background">
-
-    <div class="container">
-      <div class="copyright text-center ">
-        <p>© <span>Copyright</span> <strong class="px-1 sitename"><a href="https://linkedin.com/in/wendersonsilva" target="_blank" style="color: inherit; text-decoration: none;">Wenderson Silva</a></strong> <span>Todos os Direitos Reservados</span></p>
+  <!-- Footer -->
+  <footer class="bg-surface-container-lowest w-full py-section-padding border-t border-white/5">
+    <div class="flex flex-col md:flex-row justify-between items-center max-w-[1200px] mx-auto px-margin-desktop">
+      <div class="flex flex-col items-center md:items-start gap-4">
+        <div class="font-headline-lg text-headline-lg font-bold text-primary">Wenderson Silva</div>
+        <p class="font-label-sm text-label-sm text-on-surface-variant">© 2026 Wenderson Silva. Todos os direitos reservados.</p>
       </div>
-      <div class="social-links d-flex justify-content-center">
-        <a href=""><i class="bi bi-twitter-x"></i></a>
-        <a href=""><i class="bi bi-facebook"></i></a>
-        <a href=""><i class="bi bi-instagram"></i></a>
-        <a href=""><i class="bi bi-linkedin"></i></a>
+      <div class="flex gap-8 mt-8 md:mt-0">
+        <a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-all opacity-80 hover:opacity-100" href="https://www.linkedin.com/in/wenderson-silva007/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-all opacity-80 hover:opacity-100" href="https://github.com/wendersonw007" target="_blank" rel="noopener">GitHub</a>
+        <a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-all opacity-80 hover:opacity-100" href="mailto:wenderson17@gmail.com">Email</a>
       </div>
     </div>
-
   </footer>
 
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-  <!-- Preloader -->
-  <div id="preloader"></div>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-
-  <!-- Main JS File -->
-  <script src="assets/js/main.js"></script>
-
+  <script src="assets/js/theme-dark.js"></script>
 </body>
 
 </html>
